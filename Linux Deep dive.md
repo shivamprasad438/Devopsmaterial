@@ -235,3 +235,16 @@ grep , less , pwd , diff , file , find , head , tail , sort
 # Changing Your Password and Shell
 1. Password Badalna (passwd)
 2. Shell Badalna (chsh)
+
+# Sytemctl Command 
+It manages everything running on your linux machine ( Programs which are running on background ).
+systemctl is the same command line tool from which you give order to systemd.
+
+* Benifits or what is the aim of systemctl 
+1. Background services run 
+2. Dependecy management ( Service A is dependent on Service B so it helps)
+3. Boot Management ( What needs to start when computer starts ) 
+
+
+
+
